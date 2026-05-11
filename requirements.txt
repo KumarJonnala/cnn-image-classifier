@@ -1,0 +1,4 @@
+# Deep learning
+torch
+torchvision
+
